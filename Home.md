@@ -15,6 +15,7 @@ Features:
 - Life system (3 respawns)
 - Explosion on collision
 - Sound effects
+- Random spawning players
 
 Extras:
 - where users before they start can choose their skin
