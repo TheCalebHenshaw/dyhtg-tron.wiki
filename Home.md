@@ -9,13 +9,12 @@ Tron 2d game using pygame
 
 
 Features:
-- One versus one gameplay
-- 2 sprites
+
 - Daft punk music, different loading and gameplay
-- Life system (3 respawns)
-- Explosion on collision
-- Sound effects
-- Random spawning players
+- Life system (3 respawns)?
+- Explosion on collision?
+- Sound effects?
+- Random spawning the locations
 
 Extras:
 - where users before they start can choose their skin
@@ -59,3 +58,9 @@ Implement code to load and play music using Pygame's pygame.mixer module.
 Game Integration (1-2 members):
 Bring all the pieces together: integrate player logic, UI, and music into the game loop.
 Set up the game flow (e.g., from the home screen to the actual gameplay and back to the results screen).
+
+
+
+Current Problems:
+- Multiple windows when clicking help on home_screen
+- When someone dies the error is being thrown pygame.error: video system is not initialized
