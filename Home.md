@@ -13,8 +13,8 @@ Features:
 - 2 sprites
 - Daft punk music, different loading and gameplay
 - Life system (3 respawns)
-
-
+- Explosion on collision
+- Sound effects
 
 Extras:
 - where users before they start can choose their skin
