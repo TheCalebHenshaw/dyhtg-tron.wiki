@@ -12,6 +12,7 @@ Features:
 - One versus one gameplay
 - 2 sprites
 - Daft punk music, different loading and gameplay
+- Life system (3 respawns)
 
 
 
